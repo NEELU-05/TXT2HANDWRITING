@@ -1,0 +1,1 @@
+export { useHandwritingGenerator } from './useHandwritingGenerator';

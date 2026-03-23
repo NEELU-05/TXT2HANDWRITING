@@ -1,0 +1,415 @@
+{
+  "id": "casual-script",
+  "name": "Casual Script",
+  "version": "1.0.0",
+  "metrics": {
+    "unitsPerEm": 1000,
+    "ascender": 800,
+    "descender": -200,
+    "xHeight": 480,
+    "capHeight": 680,
+    "defaultWidth": 480
+  },
+  "characters": {
+    "a": {
+      "variants": [
+        {"id": 0, "paths": ["M 380 480 C 380 280 280 230 180 230 C 80 230 30 330 30 480 C 30 550 50 620 120 620 C 180 620 250 580 320 480 L 380 50 C 390 20 410 0 440 0"], "width": 460, "height": 500, "baselineOffset": 0, "weight": 1.0},
+        {"id": 1, "paths": ["M 390 470 C 390 270 290 220 190 220 C 90 220 40 320 40 470 C 40 540 60 610 130 610 C 190 610 260 570 330 470 L 390 60 C 400 30 420 10 450 10"], "width": 470, "height": 495, "baselineOffset": 5, "weight": 0.8}
+      ]
+    },
+    "b": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 780 C 50 500 50 200 60 50 L 60 480 C 60 280 160 230 260 230 C 400 230 450 330 450 480 C 450 630 400 730 260 730 C 160 730 60 680 60 480"], "width": 500, "height": 800, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "c": {
+      "variants": [
+        {"id": 0, "paths": ["M 380 200 C 280 130 150 130 100 230 C 50 330 50 430 100 530 C 150 630 280 630 380 580 C 400 570 420 550 440 520"], "width": 460, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "d": {
+      "variants": [
+        {"id": 0, "paths": ["M 400 780 C 390 500 390 200 400 50 M 380 480 C 380 280 280 230 180 230 C 30 230 -20 330 -20 480 C -20 630 30 730 180 730 C 280 730 380 680 380 480"], "width": 450, "height": 800, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "e": {
+      "variants": [
+        {"id": 0, "paths": ["M 40 380 L 380 380 C 380 180 280 130 180 130 C 80 130 30 230 30 380 C 30 530 80 630 180 630 C 280 630 330 580 380 530 C 400 510 420 500 440 490"], "width": 460, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "f": {
+      "variants": [
+        {"id": 0, "paths": ["M 160 30 L 160 680 C 160 830 210 880 300 880 M 60 480 L 300 480"], "width": 360, "height": 900, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "g": {
+      "variants": [
+        {"id": 0, "paths": ["M 400 480 C 400 280 300 230 200 230 C 100 230 50 330 50 480 C 50 630 100 730 200 730 C 300 730 400 680 400 480 L 400 -30 C 400 -130 300 -180 200 -180 C 120 -180 60 -150 40 -100"], "width": 450, "height": 700, "baselineOffset": -200, "weight": 1.0}
+      ]
+    },
+    "h": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 780 C 50 500 50 200 60 50 M 60 430 C 110 230 210 230 310 230 C 410 230 460 330 460 430 L 460 50 C 470 20 490 0 520 0"], "width": 540, "height": 800, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "i": {
+      "variants": [
+        {"id": 0, "paths": ["M 100 480 L 100 50 C 110 20 130 0 160 0 M 100 630 L 100 610"], "width": 200, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "j": {
+      "variants": [
+        {"id": 0, "paths": ["M 160 480 L 160 -30 C 160 -130 110 -180 10 -180 M 160 630 L 160 610"], "width": 220, "height": 700, "baselineOffset": -200, "weight": 1.0}
+      ]
+    },
+    "k": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 780 C 50 500 50 200 60 50 M 340 480 L 60 280 M 100 330 L 380 50 C 390 30 410 10 440 10"], "width": 460, "height": 800, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "l": {
+      "variants": [
+        {"id": 0, "paths": ["M 100 780 C 90 500 90 200 100 50 C 110 20 130 0 160 0"], "width": 200, "height": 800, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "m": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 60 50 M 60 380 C 110 230 160 230 210 230 C 290 230 310 330 310 430 L 310 50 M 310 380 C 360 230 410 230 460 230 C 560 230 610 330 610 430 L 610 50 C 620 20 640 0 670 0"], "width": 690, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "n": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 60 50 M 60 380 C 110 230 210 230 310 230 C 410 230 460 330 460 430 L 460 50 C 470 20 490 0 520 0"], "width": 540, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "o": {
+      "variants": [
+        {"id": 0, "paths": ["M 225 230 C 100 230 50 330 50 480 C 50 630 100 730 225 730 C 350 730 400 630 400 480 C 400 330 350 230 225 230 Z"], "width": 450, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "p": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 60 -180 M 60 480 C 60 280 160 230 260 230 C 400 230 450 330 450 480 C 450 630 400 730 260 730 C 160 730 60 680 60 480"], "width": 500, "height": 700, "baselineOffset": -200, "weight": 1.0}
+      ]
+    },
+    "q": {
+      "variants": [
+        {"id": 0, "paths": ["M 400 480 L 400 -180 C 410 -200 430 -200 460 -180 M 400 480 C 400 280 300 230 200 230 C 60 230 10 330 10 480 C 10 630 60 730 200 730 C 300 730 400 680 400 480"], "width": 480, "height": 700, "baselineOffset": -200, "weight": 1.0}
+      ]
+    },
+    "r": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 60 50 M 60 330 C 110 230 210 230 310 280 C 330 290 350 310 370 340"], "width": 390, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "s": {
+      "variants": [
+        {"id": 0, "paths": ["M 330 200 C 280 130 180 130 130 180 C 30 230 30 330 180 380 C 330 430 330 530 230 580 C 180 630 80 630 30 580 C 10 560 0 540 0 520"], "width": 380, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "t": {
+      "variants": [
+        {"id": 0, "paths": ["M 160 680 L 160 70 C 160 20 210 0 260 0 C 290 0 310 10 330 30 M 60 480 L 310 480"], "width": 360, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "u": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 60 130 C 60 30 110 -20 210 -20 C 310 -20 360 30 360 130 M 360 480 L 360 50 C 370 20 390 0 420 0"], "width": 440, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "v": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 200 50 C 210 20 230 0 260 0 L 400 480"], "width": 440, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "w": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 130 50 C 140 20 160 0 190 0 L 270 330 L 350 50 C 360 20 380 0 410 0 L 490 480"], "width": 530, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "x": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 340 50 C 350 30 370 10 400 10 M 360 480 L 80 50 C 70 30 60 10 50 10"], "width": 420, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "y": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 200 180 M 360 480 L 200 180 L 100 -180 C 80 -200 60 -200 40 -180"], "width": 400, "height": 700, "baselineOffset": -200, "weight": 1.0}
+      ]
+    },
+    "z": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 480 L 340 480 L 60 50 C 50 30 50 10 60 10 L 340 50 C 350 30 370 10 400 10"], "width": 420, "height": 500, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "A": {
+      "variants": [
+        {"id": 0, "paths": ["M 10 30 L 260 680 L 510 30 M 110 230 L 410 230"], "width": 550, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "B": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 30 L 60 680 L 300 680 C 440 680 490 630 490 530 C 490 440 400 390 300 390 L 60 390 L 300 390 C 390 390 440 340 440 250 C 440 160 390 110 300 110 L 60 110"], "width": 550, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "C": {
+      "variants": [
+        {"id": 0, "paths": ["M 440 150 C 340 50 240 50 140 100 C 40 150 -10 290 -10 340 C -10 440 40 590 140 640 C 240 690 340 690 440 590"], "width": 490, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "D": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 30 L 60 680 L 250 680 C 440 680 490 540 490 340 C 490 140 440 30 250 30 L 60 30"], "width": 540, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "E": {
+      "variants": [
+        {"id": 0, "paths": ["M 390 680 L 60 680 L 60 30 L 390 30 M 60 340 L 290 340"], "width": 440, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "F": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 30 L 60 680 L 390 680 M 60 340 L 290 340"], "width": 440, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "G": {
+      "variants": [
+        {"id": 0, "paths": ["M 440 150 C 340 50 240 50 140 100 C 40 150 -10 290 -10 340 C -10 440 40 590 140 640 C 240 690 340 690 440 590 L 440 340 L 290 340"], "width": 490, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "H": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 30 L 60 680 M 440 30 L 440 680 M 60 340 L 440 340"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "I": {
+      "variants": [
+        {"id": 0, "paths": ["M 150 30 L 150 680 M 60 680 L 240 680 M 60 30 L 240 30"], "width": 300, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "J": {
+      "variants": [
+        {"id": 0, "paths": ["M 340 680 L 340 150 C 340 50 290 30 190 30 C 90 30 40 50 40 150"], "width": 390, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "K": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 30 L 60 680 M 390 680 L 60 340 L 390 30"], "width": 440, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "L": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 680 L 60 30 L 390 30"], "width": 440, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "M": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 30 L 60 680 L 280 300 L 500 680 L 500 30"], "width": 560, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "N": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 30 L 60 680 L 440 30 L 440 680"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "O": {
+      "variants": [
+        {"id": 0, "paths": ["M 250 680 C 50 680 0 540 0 340 C 0 140 50 30 250 30 C 450 30 500 140 500 340 C 500 540 450 680 250 680 Z"], "width": 550, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "P": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 30 L 60 680 L 290 680 C 430 680 480 590 480 490 C 480 390 430 340 290 340 L 60 340"], "width": 540, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "Q": {
+      "variants": [
+        {"id": 0, "paths": ["M 250 680 C 50 680 0 540 0 340 C 0 140 50 30 250 30 C 450 30 500 140 500 340 C 500 540 450 680 250 680 Z M 340 140 L 490 30"], "width": 550, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "R": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 30 L 60 680 L 290 680 C 430 680 480 590 480 490 C 480 390 430 340 290 340 L 60 340 M 240 340 L 440 30"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "S": {
+      "variants": [
+        {"id": 0, "paths": ["M 390 590 C 340 680 190 680 90 630 C -10 580 -10 480 90 430 C 190 390 290 390 390 340 C 490 290 490 150 390 90 C 290 40 140 40 40 140"], "width": 440, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "T": {
+      "variants": [
+        {"id": 0, "paths": ["M 220 30 L 220 680 M 50 680 L 390 680"], "width": 440, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "U": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 680 L 60 190 C 60 50 150 30 250 30 C 350 30 440 50 440 190 L 440 680"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "V": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 680 L 250 30 L 440 680"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "W": {
+      "variants": [
+        {"id": 0, "paths": ["M 50 680 L 140 30 L 290 480 L 440 30 L 530 680"], "width": 580, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "X": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 680 L 440 30 M 440 680 L 60 30"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "Y": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 680 L 250 390 L 440 680 M 250 390 L 250 30"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "Z": {
+      "variants": [
+        {"id": 0, "paths": ["M 60 680 L 440 680 L 60 30 L 440 30"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "0": {
+      "variants": [
+        {"id": 0, "paths": ["M 225 680 C 50 680 0 540 0 340 C 0 140 50 30 225 30 C 400 30 450 140 450 340 C 450 540 400 680 225 680 Z"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "1": {
+      "variants": [
+        {"id": 0, "paths": ["M 200 30 L 200 680 L 100 580 M 100 30 L 300 30"], "width": 400, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "2": {
+      "variants": [
+        {"id": 0, "paths": ["M 50 590 C 50 680 150 680 250 680 C 390 680 440 590 440 490 C 440 390 340 290 50 30 L 440 30"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "3": {
+      "variants": [
+        {"id": 0, "paths": ["M 50 590 C 100 680 200 680 300 680 C 440 680 490 590 490 490 C 490 400 400 340 300 340 C 400 340 490 290 490 190 C 490 90 440 30 300 30 C 200 30 100 30 50 90"], "width": 540, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "4": {
+      "variants": [
+        {"id": 0, "paths": ["M 340 30 L 340 680 L 50 240 L 440 240"], "width": 500, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "5": {
+      "variants": [
+        {"id": 0, "paths": ["M 390 680 L 100 680 L 100 390 C 150 340 250 340 300 340 C 440 340 490 240 490 140 C 490 40 390 30 250 30 C 150 30 50 40 50 90"], "width": 540, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "6": {
+      "variants": [
+        {"id": 0, "paths": ["M 390 590 C 340 680 240 680 140 630 C 40 580 -10 490 -10 340 C -10 140 90 30 240 30 C 390 30 440 90 440 190 C 440 290 390 340 290 340 C 190 340 90 290 90 190"], "width": 490, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "7": {
+      "variants": [
+        {"id": 0, "paths": ["M 50 680 L 440 680 L 190 30 M 140 390 L 340 390"], "width": 490, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "8": {
+      "variants": [
+        {"id": 0, "paths": ["M 250 680 C 100 680 50 590 50 490 C 50 410 100 370 200 340 C 100 310 0 270 0 190 C 0 90 100 30 250 30 C 400 30 500 90 500 190 C 500 270 400 310 300 340 C 400 370 450 410 450 490 C 450 590 400 680 250 680 Z"], "width": 550, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "9": {
+      "variants": [
+        {"id": 0, "paths": ["M 100 90 C 150 30 250 30 350 80 C 450 130 500 220 500 370 C 500 570 400 680 250 680 C 100 680 50 620 50 520 C 50 420 100 370 200 370 C 300 370 400 420 400 520"], "width": 550, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    ".": {
+      "variants": [
+        {"id": 0, "paths": ["M 100 70 C 140 70 160 50 160 20 C 160 -10 140 -30 100 -30 C 60 -30 40 -10 40 20 C 40 50 60 70 100 70 Z"], "width": 200, "height": 100, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    ",": {
+      "variants": [
+        {"id": 0, "paths": ["M 100 70 C 140 70 160 50 160 20 C 160 -10 140 -30 100 -30 C 60 -30 40 -10 40 20 C 40 50 60 70 100 70 L 40 -110"], "width": 200, "height": 180, "baselineOffset": -110, "weight": 1.0}
+      ]
+    },
+    "!": {
+      "variants": [
+        {"id": 0, "paths": ["M 100 680 L 100 190 M 100 70 C 140 70 160 50 160 20 C 160 -10 140 -30 100 -30 C 60 -30 40 -10 40 20 C 40 50 60 70 100 70 Z"], "width": 200, "height": 700, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "?": {
+      "variants": [
+        {"id": 0, "paths": ["M 50 590 C 50 680 150 730 250 730 C 390 730 440 640 440 540 C 440 440 340 390 250 340 L 250 190 M 250 70 C 290 70 310 50 310 20 C 310 -10 290 -30 250 -30 C 210 -30 190 -10 190 20 C 190 50 210 70 250 70 Z"], "width": 490, "height": 750, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "'": {
+      "variants": [
+        {"id": 0, "paths": ["M 100 680 L 100 530"], "width": 200, "height": 200, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "\"": {
+      "variants": [
+        {"id": 0, "paths": ["M 80 680 L 80 530 M 180 680 L 180 530"], "width": 260, "height": 200, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    "-": {
+      "variants": [
+        {"id": 0, "paths": ["M 50 340 L 290 340"], "width": 340, "height": 100, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    ":": {
+      "variants": [
+        {"id": 0, "paths": ["M 100 390 C 140 390 160 370 160 340 C 160 310 140 290 100 290 C 60 290 40 310 40 340 C 40 370 60 390 100 390 Z M 100 70 C 140 70 160 50 160 20 C 160 -10 140 -30 100 -30 C 60 -30 40 -10 40 20 C 40 50 60 70 100 70 Z"], "width": 200, "height": 400, "baselineOffset": 0, "weight": 1.0}
+      ]
+    },
+    ";": {
+      "variants": [
+        {"id": 0, "paths": ["M 100 390 C 140 390 160 370 160 340 C 160 310 140 290 100 290 C 60 290 40 310 40 340 C 40 370 60 390 100 390 Z M 100 70 C 140 70 160 50 160 20 C 160 -10 140 -30 100 -30 C 60 -30 40 -10 40 20 C 40 50 60 70 100 70 L 40 -110"], "width": 200, "height": 500, "baselineOffset": -110, "weight": 1.0}
+      ]
+    },
+    "(": {
+      "variants": [
+        {"id": 0, "paths": ["M 190 780 C 40 630 40 150 190 20"], "width": 240, "height": 800, "baselineOffset": -100, "weight": 1.0}
+      ]
+    },
+    ")": {
+      "variants": [
+        {"id": 0, "paths": ["M 50 780 C 200 630 200 150 50 20"], "width": 240, "height": 800, "baselineOffset": -100, "weight": 1.0}
+      ]
+    },
+    " ": {
+      "variants": [
+        {"id": 0, "paths": [], "width": 240, "height": 0, "baselineOffset": 0, "weight": 1.0}
+      ]
+    }
+  },
+  "kerningPairs": {
+    "AV": -35,
+    "AW": -25,
+    "AY": -35,
+    "AT": -35,
+    "Av": -25,
+    "Aw": -15,
+    "Ay": -25,
+    "FA": -25,
+    "LT": -35,
+    "LV": -35,
+    "LW": -25,
+    "LY": -35,
+    "PA": -25,
+    "TA": -35,
+    "To": -35,
+    "Tr": -25,
+    "Tu": -25,
+    "Tw": -25,
+    "Ty": -35,
+    "VA": -35,
+    "Vo": -25,
+    "WA": -25,
+    "Wa": -15,
+    "Wo": -15,
+    "YA": -35,
+    "Yo": -35,
+    "Ya": -35
+  }
+}
