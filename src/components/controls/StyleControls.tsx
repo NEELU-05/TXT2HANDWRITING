@@ -25,6 +25,21 @@ const STYLE_OPTIONS: StyleOption[] = [
     name: 'Student Messy',
     description: 'Quick, informal notes with high variation and character. Looks authentically handwritten.',
   },
+  {
+    id: 'elegant-cursive',
+    name: 'Elegant Cursive',
+    description: 'Flowing, connected cursive handwriting with elegant curves and slanted style.',
+  },
+  {
+    id: 'bold-notes',
+    name: 'Bold Notes',
+    description: 'Bold, confident handwriting with heavier strokes. Great for emphasis and headers.',
+  },
+  {
+    id: 'tiny-neat',
+    name: 'Tiny Neat',
+    description: 'Small, precise, neat handwriting. Perfect for detailed notes and annotations.',
+  },
 ];
 
 export function StyleControls() {

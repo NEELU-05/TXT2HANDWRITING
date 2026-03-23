@@ -280,3 +280,25 @@ export const DEFAULT_PAPER_CONFIG: PaperConfig = {
   showMargin: true,
   marginLineColor: '#f5a5a5',
 };
+
+// ===== Effects Configuration =====
+export type PressureProfile = 'ballpoint' | 'fountain' | 'pencil';
+export type PaperTexture = 'none' | 'grain' | 'aged';
+
+export interface EffectsConfig {
+  /** Ink bleed intensity (0-1) */
+  inkBleedIntensity: number;
+  /** Paper texture type */
+  paperTexture: PaperTexture;
+  /** Pressure simulation profile */
+  pressureProfile: PressureProfile;
+  /** Enable/disable effects globally */
+  enableEffects: boolean;
+}
+
+export const DEFAULT_EFFECTS_CONFIG: EffectsConfig = {
+  inkBleedIntensity: 0.2,
+  paperTexture: 'none',
+  pressureProfile: 'ballpoint',
+  enableEffects: true,
+};

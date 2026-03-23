@@ -5,13 +5,17 @@ import type {
   PaperConfig,
   InkConfig,
   VariationConfig,
+  EffectsConfig,
   PaperType,
+  PressureProfile,
+  PaperTexture,
 } from '../engine/types';
 import {
   DEFAULT_PAGE_CONFIG,
   DEFAULT_INK_CONFIG,
   DEFAULT_PAPER_CONFIG,
   DEFAULT_VARIATION_CONFIG,
+  DEFAULT_EFFECTS_CONFIG,
 } from '../engine/types';
 
 // Text slice
@@ -68,11 +72,21 @@ interface VariationSlice {
   setVariationConfig: (config: Partial<VariationConfig>) => void;
 }
 
+// Effects slice
+interface EffectsSlice {
+  effectsConfig: EffectsConfig;
+  setInkBleedIntensity: (intensity: number) => void;
+  setPaperTexture: (texture: PaperTexture) => void;
+  setPressureProfile: (profile: PressureProfile) => void;
+  setEnableEffects: (enable: boolean) => void;
+  setEffectsConfig: (config: Partial<EffectsConfig>) => void;
+}
+
 // UI slice
 interface UISlice {
   previewZoom: number;
   currentPage: number;
-  activeTab: 'style' | 'paper' | 'ink' | 'spacing' | 'variation';
+  activeTab: 'style' | 'paper' | 'ink' | 'spacing' | 'variation' | 'effects';
   isExporting: boolean;
   isLoading: boolean;
   setPreviewZoom: (zoom: number) => void;
@@ -91,7 +105,7 @@ interface PreviewSlice {
 }
 
 // Combined store interface
-interface AppStore extends TextSlice, StyleSlice, PageSlice, InkSlice, VariationSlice, UISlice, PreviewSlice {}
+interface AppStore extends TextSlice, StyleSlice, PageSlice, InkSlice, VariationSlice, EffectsSlice, UISlice, PreviewSlice {}
 
 // Create the store
 export const useStore = create<AppStore>()(
@@ -165,6 +179,16 @@ export const useStore = create<AppStore>()(
       state.variationConfig = { ...state.variationConfig, ...config };
     }),
 
+    // Effects state
+    effectsConfig: { ...DEFAULT_EFFECTS_CONFIG },
+    setInkBleedIntensity: (intensity) => set((state) => { state.effectsConfig.inkBleedIntensity = intensity; }),
+    setPaperTexture: (texture) => set((state) => { state.effectsConfig.paperTexture = texture; }),
+    setPressureProfile: (profile) => set((state) => { state.effectsConfig.pressureProfile = profile; }),
+    setEnableEffects: (enable) => set((state) => { state.effectsConfig.enableEffects = enable; }),
+    setEffectsConfig: (config) => set((state) => {
+      state.effectsConfig = { ...state.effectsConfig, ...config };
+    }),
+
     // UI state
     previewZoom: 75,
     currentPage: 0,
@@ -192,6 +216,7 @@ export const usePageConfig = () => useStore((state) => state.pageConfig);
 export const usePaperConfig = () => useStore((state) => state.paperConfig);
 export const useInkConfig = () => useStore((state) => state.inkConfig);
 export const useVariationConfig = () => useStore((state) => state.variationConfig);
+export const useEffectsConfig = () => useStore((state) => state.effectsConfig);
 export const useSvgPages = () => useStore((state) => state.svgPages);
 export const useCurrentPage = () => useStore((state) => state.currentPage);
 export const usePreviewZoom = () => useStore((state) => state.previewZoom);

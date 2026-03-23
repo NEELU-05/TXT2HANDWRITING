@@ -6,9 +6,10 @@ import { PaperControls } from './PaperControls';
 import { InkControls } from './InkControls';
 import { SpacingControls } from './SpacingControls';
 import { VariationControls } from './VariationControls';
+import { EffectControls } from './EffectControls';
 import styles from './ControlsSidebar.module.css';
 
-type TabId = 'style' | 'paper' | 'ink' | 'spacing' | 'variation';
+type TabId = 'style' | 'paper' | 'ink' | 'spacing' | 'variation' | 'effects';
 
 const TABS = [
   { id: 'style' as TabId, label: 'Style', content: <StyleControls /> },
@@ -16,6 +17,7 @@ const TABS = [
   { id: 'ink' as TabId, label: 'Ink', content: <InkControls /> },
   { id: 'spacing' as TabId, label: 'Spacing', content: <SpacingControls /> },
   { id: 'variation' as TabId, label: 'Variation', content: <VariationControls /> },
+  { id: 'effects' as TabId, label: 'Effects', content: <EffectControls /> },
 ];
 
 export function ControlsSidebar() {

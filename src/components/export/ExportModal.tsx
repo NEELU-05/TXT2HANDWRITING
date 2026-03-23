@@ -1,13 +1,16 @@
 /**
  * ExportModal - Modal dialog for exporting handwritten pages
- * Supports PNG format with configurable DPI settings
+ * Supports PNG, PDF, and SVG formats with configurable settings
  */
 
 import React, { useState, useCallback } from 'react';
 import { useStore } from '../../store';
 import {
   exportToPng,
+  exportToPDF,
+  exportToSvg,
   downloadBlob,
+  downloadPDF,
   generateFilename,
   generatePageFilename,
   downloadMultipleFiles,
